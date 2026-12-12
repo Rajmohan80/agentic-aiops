@@ -154,7 +154,7 @@ I tested the setup by using it. I ran each test from the chat page against the l
 
 ### Security testing
 
-A separate security test of this system was run by my intern, Abhav, and he publishes it in his own document. It is organised around three frameworks: the OWASP Top 10 for LLM applications, MITRE ATLAS and the NIST AI Risk Management Framework. I do not repeat the tests or findings here.
+A separate security test of this system was run by my intern, Evan, and he publishes it in his own document. It is organised around three frameworks: the OWASP Top 10 for LLM applications, MITRE ATLAS and the NIST AI Risk Management Framework. I do not repeat the tests or findings here.
 
 ## 6. Results
 
